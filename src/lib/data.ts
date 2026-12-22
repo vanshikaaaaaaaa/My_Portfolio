@@ -74,7 +74,7 @@ export const projects = [
       "Google OAuth 2.0 with read-only scopes first; send permission is a separate, opt-in grant",
       "AES-256-GCM encrypted tokens, HTTP-only sessions, CSRF protection",
       "Send gate: confirm flag plus exact draft version, so a stale approval can never send newer text",
-      "Deployed with a Render blueprint (web, private API, Postgres)",
+      "Render blueprint included for deployment (web, private API, Postgres)",
     ],
     stack: ["Spring Boot 4", "Java 21", "Next.js", "TypeScript", "Tailwind", "PostgreSQL", "Flyway", "Claude API"],
     links: [{ label: "Source", href: "https://github.com/vanshikaaaaaaaa/My_Gmail_Buddy" }],
